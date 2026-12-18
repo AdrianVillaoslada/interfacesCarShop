@@ -28,7 +28,8 @@ Las siguientes capturas muestran las mismas vistas comprobadas en Edge.
 
 **Catálogo**
 
-<img width="2324" height="1001" alt="Vista del catálogo en Microsoft Edge" src="https://github.com/user-attachments/assets/a0da864f-d864-4597-baa0-9fbddc231110" />
+<img width="2000" height="943" alt="imagen" src="https://github.com/user-attachments/assets/e49321ae-b5ed-40b9-a674-a4a76dc6a9d9" />
+
 
 ## Dispositivos móviles
 
