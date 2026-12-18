@@ -48,3 +48,4 @@ Las siguientes capturas muestran las mismas vistas comprobadas en Edge.
 
 **Catálogo**
 <img width="1664" height="911" alt="Vista móvil del Samsung Galaxy A55 - segunda captura" src="https://github.com/user-attachments/assets/740a9242-04e2-4ce3-aec2-a714205116e1" />
+
