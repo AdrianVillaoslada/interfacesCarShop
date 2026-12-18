@@ -35,12 +35,16 @@ Las siguientes capturas muestran las mismas vistas comprobadas en Edge.
 
 ### iPhone 16 Pro Max
 
+**Catálogo**
 <img width="1661" height="1105" alt="Vista móvil del iPhone 16 Pro Max - primera captura" src="https://github.com/user-attachments/assets/124fe512-df7d-447c-a7e2-3842e41f2867" />
 
+**Vista principal del index**
 <img width="934" height="1067" alt="Vista móvil del iPhone 16 Pro Max - segunda captura" src="https://github.com/user-attachments/assets/476c3b0c-2031-4b2f-851f-de2862c7b366" />
 
 ### Samsung Galaxy A55
 
+**Vista principal del index**
 <img width="988" height="872" alt="Vista móvil del Samsung Galaxy A55 - primera captura" src="https://github.com/user-attachments/assets/82038a20-1186-42bd-8946-45239d55d92d" />
 
+**Catálogo**
 <img width="1664" height="911" alt="Vista móvil del Samsung Galaxy A55 - segunda captura" src="https://github.com/user-attachments/assets/740a9242-04e2-4ce3-aec2-a714205116e1" />
